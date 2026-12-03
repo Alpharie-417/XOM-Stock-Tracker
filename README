@@ -1,0 +1,7 @@
+![chart](Screenshot 2026-12-03 184355.png)
+![chart](Screenshot 2026-12-03 184508.png)
+
+How to run: 
+open the folder is VS code
+Start a live server
+add your own stock API key in the "YOUR_API_KEY_HERE" string.
